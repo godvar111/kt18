@@ -1,0 +1,21 @@
+﻿<Window x:Class="кт18.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:кт18"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800">
+    <Grid>
+        <TextBlock x:Name="txtQuestion" FontSize="20"/>
+
+        <RadioButton x:Name="cnopca1"  Margin="100,90,0,-40"/>
+        <RadioButton x:Name="cnopca2"  Margin="100,110,0,-40"/>
+        <RadioButton x:Name="cnopca3"  Margin="100,130,0,-40"/>
+        <RadioButton x:Name="cnopca4"  Margin="100,150,0,-40"/>
+        <ComboBox x:Name="vibor" Width="200" Height="70" Margin="190,15,410,349"/>
+
+        <Button Content="Ответить" Click="Button_Click" Margin="0,319,0,0"/>
+        <TextBlock x:Name="txscore" FontSize="18" Margin="0,217,0,162"/>
+    </Grid>
+</Window>
